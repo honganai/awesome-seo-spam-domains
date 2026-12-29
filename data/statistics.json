@@ -1,0 +1,10 @@
+{
+  "domains": 4606,
+  "latest_observation": "2026-12-29",
+  "categories": {
+    "link_generator": 4458,
+    "paid_links": 24,
+    "repeated_links": 124
+  },
+  "schema_version": 1
+}

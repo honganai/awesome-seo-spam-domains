@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; frame-src 'none'; img-src 'self'; script-src 'self'; style-src 'self'">
+<title>Backlink risk checker · Open SEO Spam Domains</title>
+<meta name="description" content="Check referring domains against an open dataset of link generators, backlink pricing and repeated links. Paste domains or open a CSV. Files stay in your browser.">
+<link rel="icon" href="./assets/mark.svg">
+<link rel="stylesheet" href="./assets/style.css">
+<script type="module" src="./assets/ui.mjs"></script>
+</head>
+<body>
+<header><nav><a class="brand" href="./"><img src="./assets/mark.svg" alt="" width="36" height="36">Open SEO<span>Domains</span></a>
+<div class="navlinks"><a class="wide" data-t="method" href="https://github.com/honganai/awesome-seo-spam-domains/blob/main/docs/methodology.md">Method</a>
+<a href="https://github.com/honganai/awesome-seo-spam-domains" class="github">GitHub ↗</a>
+<select id="language" aria-label="Language"><option value="en">English</option><option value="zh">简体中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="es">Español</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="pt">Português</option></select></div></nav></header>
+<main>
+<section class="intro">
+<div><div class="eyebrow"><span class="dot"></span><span data-t="snapshot">DATA SNAPSHOT</span> / <time>2026-12-29</time></div>
+<h1 data-t="title">Backlink risk checker</h1>
+<p data-t="intro">Find link generators, paid link offers and repeated links in your backlink sources.</p></div>
+<div class="tally"><strong>4,606</strong><span data-t="listedCount">domains in this snapshot</span></div>
+</section>
+<section class="box">
+<div class="boxhead"><label for="domains" data-t="input">Domains or URLs</label>
+<button id="demo" class="link" data-t="example" disabled>Try an example</button></div>
+<textarea id="domains" rows="5" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="example.org&#10;https://news.example.com/article" maxlength="3000000"></textarea>
+<div id="fileinfo" hidden><span id="name"></span><button id="remove" aria-label="Remove file">×</button></div>
+<div id="picker" hidden><label for="column" data-t="col">Source column</label> <select id="column"></select> <label><input id="skip" type="checkbox" checked> <span data-t="header">Skip header</span></label></div>
+<div class="line"><span data-t="limit">One per line · Up to 50,000 rows or 10 MB</span><button id="clear" class="link" data-t="clear">Clear</button></div>
+<div class="actions">
+<input hidden type="file" id="file" accept=".csv,.tsv,.txt">
+<button id="choose" class="outline"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6"/></svg><span data-t="upload">Open CSV</span></button>
+<button id="go" class="solid" disabled><span data-t="go">Check domains</span> <span aria-hidden="true">→</span></button>
+</div>
+<div id="message" role="status" aria-live="polite">Loading…</div>
+</section>
+<div class="privacy"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span data-t="privacy">Your list stays in this browser. We never visit the URLs you enter.</span></div>
+<section id="results" hidden tabindex="-1">
+<div class="boxhead"><h2 data-t="results">Results</h2><button class="outline" id="save" data-t="save">Export all CSV</button></div>
+<div id="summary" role="status"></div><p id="counts"></p>
+<p class="note" data-t="caution">Review each match before acting. An unlisted domain may still carry risk.</p>
+<div class="filters"><select id="filter" aria-label="Filter results"><option data-t="all" value="">All domains</option>
+<option data-t="listed" value="listed">Listed</option><option data-t="link_generator" value="link_generator">Link generator</option><option data-t="paid_links" value="paid_links">Paid link offer</option><option data-t="repeated_links" value="repeated_links">Repeated links</option><option data-t="other" value="other">Not listed</option></select><input type="search" id="search" aria-label="Search domains"></div>
+<div id="rows"></div>
+<div class="pagination"><button class="link" id="prev" aria-label="Previous">←</button><span id="page"></span><button class="link" id="next" aria-label="Next">→</button></div>
+</section>
+<aside><img src="assets/supporter-linnk.png" width="42" height="42" alt=""><div><small data-t="supported">Supported by</small> <strong>Linnk AI</strong><p id="pitch">Summarize long SEO reports and check the details in the original document.</p></div><a id="product" href="https://linnk.ai/?utm_source=github&amp;utm_medium=opensource&amp;utm_campaign=seo_spam_domains&amp;utm_content=checker_card_linnk_en" target="_blank" rel="noopener noreferrer">Linnk AI ↗</a></aside>
+<section class="about">
+<h2 data-t="inside">What’s in the data?</h2><div class="stats"><div class="stat"><strong>4,458</strong><span data-t="link_generator">Link generator</span></div><div class="stat"><strong>24</strong><span data-t="paid_links">Paid link offer</span></div><div class="stat"><strong>124</strong><span data-t="repeated_links">Repeated links</span></div></div>
+<div class="info"><span data-t="how">Exact domain matches only. We ignore www. and keep other subdomains separate.</span> <a href="https://github.com/honganai/awesome-seo-spam-domains/blob/main/docs/methodology.md" data-t="method">Method</a></div>
+</section>
+</main>
+<footer><div><a href="./data/domains.txt" download>TXT ↓</a><a href="./data/domains.csv" download>CSV ↓</a><a href="./data/domains.json" download>JSON ↓</a></div>
+<a href="https://github.com/honganai/awesome-seo-spam-domains/issues/new/choose" data-t="correct">Suggest a correction ↗</a></footer>
+</body></html>
